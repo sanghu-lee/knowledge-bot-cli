@@ -1,0 +1,3 @@
+{"type":"user","sessionId":"claude-parse-001","message":{"role":"user","content":"How did I implement the caching layer?"}}
+{"type":"assistant","sessionId":"claude-parse-001","message":{"role":"assistant","content":[{"type":"text","text":"The caching layer uses an in-memory LRU cache in lib/cache.js with a 5 minute TTL and a max of 500 entries."}]}}
+{"type":"assistant","sessionId":"claude-parse-001","message":{"role":"assistant","content":[{"type":"text","text":"Cache invalidation happens on write through a pub/sub channel so all workers drop the stale key."}]}}

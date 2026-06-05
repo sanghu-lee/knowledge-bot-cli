@@ -1,0 +1,6 @@
+{"type":"assistant","sessionId":"broken-300","message":{"role":"assistant","content":[{"type":"text","text":"This is a valid line that should be parsed: the search index is built with a simple inverted index in lib/index.js."}]}}
+{"type":"assistant","sessionId":"broken-300","message":{"role":"assistant","content":[{"type":"text","text":""}]}}
+{"type":"assistant","sessionId":"broken-300","message":{"role":"assistant","content":[{"type":"text","text":"   "}]}}
+{"type":"assistant","sessionId":"broken-300","message":{"role":"assistant","content":[{"type":"text","text": MALFORMED JSON HERE }]}}
+{not even close to json}
+{"type":"assistant","sessionId":"broken-300","message":{"role":"assistant","content":[{"type":"text","text":"Another valid line: pagination uses keyset pagination ordered by created_at for stable results."}]}}

@@ -1,0 +1,5 @@
+{"type":"message","session_id":"codex-sess-100","role":"user","content":[{"type":"text","text":"내가 React 무한 스크롤을 어떻게 구현했지?"}]}
+{"type":"message","session_id":"codex-sess-100","role":"assistant","content":[{"type":"text","text":"Infinite scroll was implemented with an IntersectionObserver in components/Feed.jsx. When the sentinel div enters the viewport we call fetchNextPage from React Query, which appends results and tracks the cursor."}]}
+{"type":"message","session_id":"codex-sess-100","role":"user","content":[{"type":"text","text":"이미지 lazy loading은?"}]}
+{"type":"message","session_id":"codex-sess-100","role":"assistant","content":[{"type":"text","text":"Images use native loading=\"lazy\" plus a blur-up placeholder generated at build time. The component lives in components/LazyImage.jsx and falls back to eager loading above the fold."}]}
+{"type":"message","session_id":"codex-sess-101","role":"assistant","content":[{"type":"text","text":"We added a Dockerfile with a multi-stage build: a builder stage runs npm ci and tsc, then a slim runtime stage copies only dist/ and production node_modules. The final image is about 120MB."}]}

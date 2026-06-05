@@ -1,0 +1,6 @@
+{"type":"user","sessionId":"claude-sess-001","message":{"role":"user","content":"내가 JWT 인증을 어떻게 구현했지? 토큰 만료를 어떻게 다뤘는지 기억이 안 나."}}
+{"type":"assistant","sessionId":"claude-sess-001","message":{"role":"assistant","content":[{"type":"text","text":"We implemented JWT authentication in src/auth/jwt.js. Access tokens expire after 15 minutes and a refresh-token endpoint at POST /auth/refresh issues a new pair. The middleware verifies the signature with jsonwebtoken and rejects expired tokens with a 401."}]}}
+{"type":"user","sessionId":"claude-sess-001","message":{"role":"user","content":"좋아. 그리고 rate limiting은 어디에 넣었더라?"}}
+{"type":"assistant","sessionId":"claude-sess-001","message":{"role":"assistant","content":[{"type":"text","text":"Rate limiting lives in middleware/rateLimit.js using a sliding-window counter stored in Redis. Each IP is capped at 100 requests per minute and exceeding it returns HTTP 429."}]}}
+{"type":"user","sessionId":"claude-sess-002","message":{"role":"user","content":"PostgreSQL 연결 풀 설정을 어떻게 했었지?"}}
+{"type":"assistant","sessionId":"claude-sess-002","message":{"role":"assistant","content":[{"type":"text","text":"The PostgreSQL connection pool is configured in db/pool.js with a max of 10 connections, idleTimeoutMillis of 30000, and we use the pg library. Migrations run through node-pg-migrate on startup."}]}}

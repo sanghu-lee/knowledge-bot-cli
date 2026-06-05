@@ -1,0 +1,20 @@
+{
+  "name": "knowledge-bot-cli",
+  "version": "1.0.0",
+  "description": "Answer questions from your coding-agent session logs, with citations.",
+  "type": "module",
+  "bin": {
+    "knowledge-bot": "cli.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node cli.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@google/genai": "^0.13.0",
+    "@slack/bolt": "^4.7.3"
+  }
+}
